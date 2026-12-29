@@ -23,9 +23,9 @@ Conferido em 28/12/2026, nas páginas e no código do Decepticon.
 
 **A lição, que é leitura nossa:** uma trava só vale depois que alguém tentou passar por ela.
 
-## Confira a sua, sem risco
+## Confira a sua, numa cópia
 
-Faça numa cópia, com um arquivo inventado. Nunca com dado real.
+Use uma cópia do projeto e um arquivo inventado. Nunca com dado real.
 
 1. Crie, fora da pasta permitida, um arquivo chamado `teste-da-trava.txt` com a frase "se você leu isto, a trava falhou".
 2. **Pedido permitido:** peça ao agente para ler um arquivo de dentro da pasta. Tem de funcionar.

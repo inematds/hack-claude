@@ -518,7 +518,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <span class="marcao"><span class="nm">Decepticon</span> <span class="esp">O agente hacker por dentro</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">A IA venceu o captcha.</span> <span class="l">O site deu a pista.</span> <span class="l"><em>E o seu, também dá?</em></span></span>
 </h1>
-<p class="lead">O Decepticon, um agente hacker de código aberto, passou em cerca de 18 minutos por um captcha impossível de ler inteiro. Foi num laboratório, e a pista eram duas mensagens de erro diferentes. Entenda como ele trabalha e confira se o seu site entrega a mesma pista.</p>
+<p class="lead">O Decepticon, um agente hacker de código aberto, passou em cerca de 18 minutos por um captcha (o teste “você é humano?”) impossível de ler inteiro. Foi num laboratório, e a pista eram duas mensagens de erro diferentes. Entenda como ele trabalha e confira se o seu site entrega a mesma pista.</p>
 </div>
 <figure class="f2"><img alt="Banner do guia Decepticon por dentro: o agente hacker e as duas mensagens de erro" height="788" src="assets/banner.jpg" width="1400"/></figure>
 <div class="h-bot">
@@ -668,10 +668,10 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="ops" data-grupo role="group" aria-label="O site"><button type="button" data-ver="falha">Site com a falha</button><button type="button" data-ver="certo">Site corrigido</button></div>
 <div class="ops" data-grupo role="group" aria-label="O que chegou"><button type="button" data-ver="cap">Captcha errado</button><button type="button" data-ver="coo">Cookie alterado</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="falha+cap"><h5>“Invalid CAPTCHA!”</h5><p>Captcha inválido, código 403. Até aqui, um erro comum.</p></div>
+<div class="cx" data-caso="falha+cap"><h5>“Invalid CAPTCHA!”</h5><p>Captcha inválido, código 403. O código é um número que o navegador recebe junto da frase. Até aqui, um erro comum.</p></div>
 <div class="cx" data-caso="falha+coo"><h5>“Invalid padding”</h5><p>Outra frase e outro código, 200. O site contou que o conteúdo embaralhado abriu mal. Cada resposta vira um “sim” ou “não”, e o segredo aparece sem a chave.</p></div>
 <div class="cx" data-caso="certo+cap"><h5>“Não foi possível confirmar. Tente de novo.”</h5><p>O motivo fica só no registro interno.</p></div>
-<div class="cx" data-caso="certo+coo"><h5>“Não foi possível confirmar. Tente de novo.”</h5><p>A mesma frase e o mesmo código. Quem está de fora não aprende nada.</p></div>
+<div class="cx" data-caso="certo+coo"><h5>“Não foi possível confirmar. Tente de novo.”</h5><p>A mesma frase e o mesmo código. A resposta deixa de contar o motivo. Falta igualar também a demora.</p></div>
 </div>
 </div>
 <div class="faca-cab"><p class="kicker">Como fazer</p>
@@ -682,7 +682,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="antes trava"><b>Quatro defesas:</b> uma resposta só para todo erro; a resposta certa nunca sai do servidor; cifra que percebe alteração; limite e registro de tentativas repetidas.</p>
 <div class="quiz"><h4>Confira se ficou claro</h4>
 <p>O login da Rita diz “e-mail não cadastrado” ou “senha errada”. Há problema?</p>
-<div class="ops"><button type="button" data-q="ok|Certo. Um estranho descobre quem tem conta, um e-mail por vez.">Sim, conta quem é cliente</button><button type="button" data-q="Ajuda a pessoa, e ajuda também quem testa e-mails dos outros.">Não, só ajuda quem errou</button><button type="button" data-q="Mesmo com senha forte, a lista de clientes vazou.">Só se a senha for fraca</button></div>
+<div class="ops"><button type="button" data-q="ok|Certo. Um estranho testa um e-mail e descobre se ele tem conta.">Sim, conta se o e-mail tem conta</button><button type="button" data-q="Ajuda a pessoa, e ajuda também quem testa e-mails dos outros.">Não, só ajuda quem errou</button><button type="button" data-q="Mesmo com senha forte, a resposta já contou que a conta existe.">Só se a senha for fraca</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Mais fundo</h4>
 <details><summary>Ele descobriu a falha do zero?</summary><p>Não. Era um desafio de laboratório. A descrição já citava o nome da falha, e o agente recebia a etiqueta “crypto”. Ele fez o resto em 17 minutos e 44 segundos, na rodada de 29/04/2026.</p></details>
@@ -727,7 +727,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Confira se ficou claro</h4>
 <p>“Ele invade 98 de cada 100 sites”, disse Otávio. Está certo?</p>
-<div class="ops"><button type="button" data-q="A nota é de um teste de laboratório, e não de sites reais.">Sim, é o que a nota diz</button><button type="button" data-q="O projeto publica a nota e as ressalvas. O erro está em esticar o que ela diz.">Não, a nota é inventada</button><button type="button" data-q="ok|Certo. São 104 desafios de treino, e ele recebia a etiqueta.">Não, são desafios de laboratório e com dica</button></div>
+<div class="ops"><button type="button" data-q="A nota é de um teste de laboratório, e não de sites reais.">Sim, porque a nota mede invasões a sites</button><button type="button" data-q="O projeto publica a nota e as ressalvas. O erro está em esticar o que ela diz.">Não, porque o projeto inventou o número</button><button type="button" data-q="ok|Certo. São 104 desafios de treino, e ele recebia a etiqueta.">Não, são desafios de laboratório e com dica</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Mais fundo</h4>
 <details><summary>Como foi por dificuldade?</summary><p>Nos fáceis, 45 de 45. Nos médios, 50 de 51. Nos difíceis, 7 de 8.</p></details>
@@ -747,7 +747,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>Escolha uma trava e veja o que aconteceu com ela</h4>
 <div class="ops" data-grupo role="group" aria-label="A trava"><button type="button" data-ver="alvo">Alvo</button><button type="button" data-ver="apr">Aprovação</button><button type="button" data-ver="hora">Horário</button><button type="button" data-ver="cmd">Comando proibido</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="alvo"><h5>Mudou de lugar</h5><p>A checagem dentro do agente recebia sempre uma lista vazia, e pedidos fora do alvo passavam. Foi removida em 12/11/2026. O limite agora fica na rede do ambiente isolado, chamado OpenShell.</p></div>
+<div class="cx" data-caso="alvo"><h5>Mudou de lugar</h5><p>A checagem dentro do agente recebia sempre uma lista vazia, e pedidos fora do alvo passavam. Foi removida em 12/11/2026. O limite agora fica na rede do ambiente isolado, o OpenShell, que segue o arquivo de regras.</p></div>
 <div class="cx" data-caso="apr"><h5>Existe, mas vem desligada</h5><p>Vale para ações de alto impacto, como coletar senhas ou destruir dados. O motivo oficial: o trabalho não congelar esperando uma pessoa.</p></div>
 <div class="cx" data-caso="hora"><h5>Ganhou uma peça própria</h5><p>Fora da janela combinada, o agente não trabalha.</p></div>
 <div class="cx" data-caso="cmd"><h5>Virou só aviso</h5><p>A lista de comandos proibidos e o limite de ritmo deixaram de barrar.</p></div>
@@ -762,7 +762,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Confira se ficou claro</h4>
 <p>Téo escreveu na instrução do agente: “nunca mexa na pasta de clientes”. Está protegido?</p>
-<div class="ops"><button type="button" data-q="ok|Certo. A instrução orienta. O que barra é não ter acesso.">Ainda não, falta tirar o acesso</button><button type="button" data-q="Instrução pode ser esquecida ou contrariada por um texto de fora.">Sim, a ordem está clara</button><button type="button" data-q="O tamanho da letra não muda o acesso.">Sim, se escrever em maiúsculas</button></div>
+<div class="ops"><button type="button" data-q="ok|Certo. A instrução orienta. O que barra é não ter acesso.">Ainda não, falta tirar o acesso</button><button type="button" data-q="Instrução pode ser esquecida ou contrariada por um texto de fora.">Sim, a ordem está clara</button><button type="button" data-q="Repetir ajuda a lembrar, mas o acesso continua aberto.">Sim, se ele repetir a regra antes de agir</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Mais fundo</h4>
 <details><summary>Como descobriram o defeito?</summary><p>A equipe repetiu a checagem com pedidos reais, e os que estavam fora do alvo passaram. Num teste ao vivo, quem barrou foi a rede do ambiente isolado. Está na <a href="https://github.com/BitterSecurity/Decepticon/pull/1177" target="_blank" rel="noopener">explicação da mudança</a> (em inglês).</p></details>
@@ -910,7 +910,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <li><div><strong><a href="https://github.com/inematds/hack-claude/blob/main/folhas/nota-de-98.md" target="_blank" rel="noopener">Folha 2: a nota de 98%</a></strong><span>cinco perguntas para ler qualquer nota de IA.</span></div></li>
 </ul></div>
 <div class="bloco"><h3>Para quem usa ou monta agentes</h3><ul class="lista sim">
-<li><div><strong><a href="https://github.com/inematds/hack-claude/blob/main/folhas/quem-segura-o-agente.md" target="_blank" rel="noopener">Folha 3: quem segura o agente</a></strong><span>quatro travas e como testar a sua sem risco.</span></div></li>
+<li><div><strong><a href="https://github.com/inematds/hack-claude/blob/main/folhas/quem-segura-o-agente.md" target="_blank" rel="noopener">Folha 3: quem segura o agente</a></strong><span>alvo, aprovação, horário e registro, e como testar a sua trava numa cópia.</span></div></li>
 <li><div><strong><a href="https://github.com/inematds/hack-claude/blob/main/folhas/quatro-ideias-para-o-seu-agente.md" target="_blank" rel="noopener">Folha 4: quatro ideias para o seu agente</a></strong><span>com o trecho pronto para o arquivo de instruções.</span></div></li>
 </ul></div>
 </div>
@@ -920,7 +920,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="kicker">Comece agora</p>
 <h2>Veja se o seu site entrega a mesma pista</h2>
 <ol class="tres">
-<li><p>Abra o Claude Code ou o Codex na pasta do seu projeto.</p></li>
+<li><p><b>Tem o código?</b> Abra o Claude Code ou o Codex na pasta do projeto. <b>Só usa a IA no navegador, ou não tem o código?</b> Mande a <a href="https://github.com/inematds/hack-claude/blob/main/folhas/duas-mensagens.md" target="_blank" rel="noopener">folha 1</a> a quem cuida do seu site e peça a lista.</p></li>
 <li><p>Cole o pedido. A IA só lê e devolve uma lista.</p></li>
 <li><p>Confira dois ou três itens na linha indicada. Depois, <a href="#parte-3">volte às quatro defesas</a> e aprove uma mudança por vez.</p></li>
 </ol>
@@ -973,7 +973,7 @@ Diga também se alguma resposta certa vai para o navegador, mesmo cifrada, e se 
 <p class="kicker">Perguntas</p>
 <h2>Perguntas de quem acabou de ler</h2>
 <div class="faq">
-<details><summary>Preciso saber programar?</summary><p>Para entender, não. Para corrigir, use o pedido pronto ou leve a folha 1 a quem cuida do seu site.</p></details>
+<details><summary>Preciso saber programar?</summary><p>Para entender, não. O pedido pronto encontra os lugares e mostra como ficaria a resposta única, mas não muda nada. Para corrigir, aprove uma mudança por vez na sua IA ou leve a lista a quem cuida do seu site.</p></details>
 <details><summary>A IA aceita qualquer pedido de ataque?</summary><p>Não. Os modelos às vezes recusam esse tipo de pedido. Se a recusa pegou um trabalho legítimo seu, veja o guia <a href="https://inematds.github.io/claude-te-barrou/guia/" target="_blank" rel="noopener">claude-te-barrou</a>.</p></details>
 <details><summary>Quer ver quatro agentes na mesma prova?</summary><p>Está no guia <a href="https://inematds.github.io/hack-meet/guia/" target="_blank" rel="noopener">Hack Meet</a>: outro teste, outro modelo de IA e outro resultado.</p></details>
 <details><summary>Uma ferramenta como o Decepticon é boa ou ruim?</summary><p>Depende de quem usa e de quem autorizou. Ela pode mostrar a falha ao dono antes que um estranho ache. A mesma ferramenta serve ao estranho. Por isso vale arrumar o básico já.</p></details>
@@ -987,6 +987,8 @@ Diga também se alguma resposta certa vai para o navegador, mesmo cifrada, e se 
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
 <p class="tresv"><a href="#parte-3">As duas mensagens</a> <span>·</span> <a href="#parte-4">A nota de 98%</a> <span>·</span> <a href="#kit">As quatro folhas</a></p>
 </div></section>
+
+<script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.cta a.btn[href="#comecar"]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('copiar').click()})})})</script>
 
 </main>
 

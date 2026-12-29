@@ -28,7 +28,7 @@ Este kit serve para você conferir se o seu site fala demais e se o seu agente t
 
 - **[Folha 1: as duas mensagens de erro](folhas/duas-mensagens.md):** a falha explicada com um porteiro, quatro defesas e o pedido pronto.
 - **[Folha 2: a nota de 98%](folhas/nota-de-98.md):** cinco perguntas para ler qualquer nota de IA.
-- **[Folha 3: quem segura o agente](folhas/quem-segura-o-agente.md):** alvo, aprovação, horário e registro, e como testar a sua trava sem risco.
+- **[Folha 3: quem segura o agente](folhas/quem-segura-o-agente.md):** alvo, aprovação, horário e registro, e como testar a sua trava numa cópia.
 - **[Folha 4: quatro ideias para o seu agente](folhas/quatro-ideias-para-o-seu-agente.md):** com um trecho pronto para o `CLAUDE.md` ou o `AGENTS.md`.
 
 ## O caso do captcha

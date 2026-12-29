@@ -28,7 +28,7 @@ This toolkit is for checking whether your site says too much and whether your ag
 
 - **[Sheet 1: the two error messages](folhas/duas-mensagens.md):** the flaw explained with a doorman, four defenses and the ready-made request.
 - **[Sheet 2: the 98% score](folhas/nota-de-98.md):** five questions for reading any AI score.
-- **[Sheet 3: who holds the agent back](folhas/quem-segura-o-agente.md):** target, approval, schedule and logging, and how to test your lock without risk.
+- **[Sheet 3: who holds the agent back](folhas/quem-segura-o-agente.md):** target, approval, schedule and logging, and how to test your lock in a copy.
 - **[Sheet 4: four ideas for your agent](folhas/quatro-ideias-para-o-seu-agente.md):** with a ready-made snippet for `CLAUDE.md` or `AGENTS.md`.
 
 ## The captcha case

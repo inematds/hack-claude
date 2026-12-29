@@ -28,7 +28,7 @@ Este kit sirve para que revises si tu sitio habla de más y si tu agente tiene q
 
 - **[Hoja 1: los dos mensajes de error](folhas/duas-mensagens.md):** la falla explicada con un portero, cuatro defensas y el pedido listo.
 - **[Hoja 2: la nota de 98%](folhas/nota-de-98.md):** cinco preguntas para leer cualquier nota de una IA.
-- **[Hoja 3: quién frena al agente](folhas/quem-segura-o-agente.md):** objetivo, aprobación, horario y registro, y cómo probar tu traba sin riesgo.
+- **[Hoja 3: quién frena al agente](folhas/quem-segura-o-agente.md):** objetivo, aprobación, horario y registro, y cómo probar tu traba en una copia.
 - **[Hoja 4: cuatro ideas para tu agente](folhas/quatro-ideias-para-o-seu-agente.md):** con un fragmento listo para el `CLAUDE.md` o el `AGENTS.md`.
 
 ## El caso del captcha

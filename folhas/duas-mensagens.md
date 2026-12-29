@@ -1,6 +1,6 @@
 # Folha 1: as duas mensagens de erro
 
-**Para quem:** você tem um site, um app ou uma API no ar.
+**Para quem:** você tem um site, um app ou uma API no ar. API é a porta por onde programas conversam com o seu sistema.
 **No fim:** você sabe procurar, no seu próprio código, os lugares em que o erro conta mais do que deveria.
 
 ## A falha, explicada com um porteiro
@@ -16,7 +16,7 @@ Um site faz igual. Se cada motivo de erro tem uma resposta diferente, quem insis
 
 Captcha é o teste que pergunta se você é uma pessoa. Num desafio de laboratório, ele tinha 14 caracteres, e a imagem mostrava só 8. A resposta completa ia cifrada, isto é, embaralhada por uma chave, dentro de um cookie. Cookie é um pequeno dado que o site guarda no navegador do visitante.
 
-O site respondia de dois jeitos:
+O site respondia de dois jeitos. O código, 403 ou 200, é um número que o navegador recebe junto da frase:
 
 | O que chegava ao site | O que ele respondia |
 |---|---|
@@ -38,7 +38,7 @@ E a regra que vale para tudo: **só teste o que é seu ou com autorização por 
 
 ## O pedido pronto
 
-Abra o Claude Code ou o Codex na pasta do **seu** projeto e cole:
+Abra o Claude Code ou o Codex na pasta do **seu** projeto e cole. Não tem o código? Mande esta folha a quem cuida do seu site e peça a lista.
 
 ```text
 Leia o código deste projeto, que é meu ou que tenho autorização por escrito para revisar. Trabalhe só em leitura: não mude nada, não rode nada e não envie pedido a nenhum site.
