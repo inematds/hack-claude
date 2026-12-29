@@ -18,6 +18,8 @@ Full guide: **https://inematds.github.io/hack-claude/guia/en/**
 
 Open Claude Code or Codex in **your** project folder and paste the request from [sheet 1](folhas/duas-mensagens.md) (in Portuguese). The AI only reads the code. It lists where login, sign-up, coupon, captcha, password link or cookie reply differently depending on the reason for the error, with file and line.
 
+The prompt is also ready to copy, in English, in the [guide](https://inematds.github.io/hack-claude/guia/en/#comecar).
+
 ## How much it costs
 
 Reading is free, and there is no pay-per-use charge. If you paste the ready-made request into your AI, the conversation uses up the limit of the plan you already have. Check the price on each one's official website.

@@ -18,6 +18,8 @@ Guía completa: **https://inematds.github.io/hack-claude/guia/es/**
 
 Abre Claude Code o Codex en la carpeta de **tu** proyecto y pega el pedido de la [hoja 1](folhas/duas-mensagens.md) (en portugués). La IA solo lee el código y hace una lista de los puntos donde el inicio de sesión, el registro, el cupón, el captcha, el enlace de contraseña o la cookie responden distinto según el motivo del error, con archivo y línea.
 
+La instrucción también está lista para copiar, en español, en la [guía](https://inematds.github.io/hack-claude/guia/es/#comecar).
+
 ## Cuánto cuesta
 
 Leer es gratis, y no se cobra por uso. Si pegas el pedido listo en tu IA, la conversación gasta el límite del plan que ya tienes. Revisa el precio en el sitio oficial de cada una.
